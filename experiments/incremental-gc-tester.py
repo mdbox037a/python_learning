@@ -4,8 +4,8 @@ import resource
 import sys
 
 PAYLOAD_SIZE = 4096  # 4 KB per cycle
-WINDOW_SIZE = 1000  # Max live cycles at any moment (~4 MB live data)
-ITERATIONS = 50_000
+WINDOW_SIZE = 2500  # Max live cycles at any moment (~4 MB live data)
+ITERATIONS = 150_000
 
 
 class Node:
